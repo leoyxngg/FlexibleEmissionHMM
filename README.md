@@ -8,13 +8,12 @@ This CSCD94 project studies how the choice of emission distribution affects what
 |---|---|
 | [`src/flexible_emission_hmm/`](src/flexible_emission_hmm/) | Core HMM implementation, including emissions, inference, and Baum–Welch training |
 | [`src/hmmlearn_flow_hmm/`](src/hmmlearn_flow_hmm/) | `hmmlearn` backend for HMMs with neural spline flow emissions |
-| [`src/synthetic_data_generation/`](src/synthetic_data_generation/) | Simulates hidden-state sequences and their observations |
+| [`src/synthetic_data_generation/`](src/synthetic_data_generation/) | Simulates hidden state sequences and their observations for generation of synthetic data |
 | [`src/model_evaluation/`](src/model_evaluation/) | Aligns synthetic state labels, evaluates market forecasts, and implements trading strategies and backtests |
 | [`scripts/`](scripts/) | Plans cluster runs, trains models, collects checkpoints, and scores saved fits |
 | [`notebooks/`](notebooks/) | Presents experiments and regenerates paper tables and figures. Python modules here support experiment-specific training and evaluation. |
 | [`notebooks/sp500/`](notebooks/sp500/) | Local S&P 500 experiments and their benchmark scripts |
 | [`data/`](data/) | Raw and processed market inputs, synthetic datasets, and saved experiment artifacts |
-| `cluster_runs/` | Local run plans, receipts, checkpoints, and evaluation tables. Git ignores this directory. |
 | [`output/`](output/) | Paper figure exports and GMM component-validation code and results |
 | [`tests/`](tests/) | Regression checks for model training, evaluation, and S&P 500 benchmark behavior |
 | [`reports/`](reports/), [`docs/`](docs/), [`leo_slides/`](leo_slides/) | Project reports, research notes and references, and weekly slides |
