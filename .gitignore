@@ -13,3 +13,16 @@ data/synthetic/mean_volatility_regime_experiments
 data/synthetic/nf_spline_experiments
 data/diagnostics
 /cluster_runs/
+.ruff_cache/
+/output/synthetic_overfitting/restart_checkpoint_scores/
+/output/spline_regularization_pilot/fits/
+/output/observed_jacobian_pilot/fits/
+/output/regularization_150_pilot/fits/
+/output/week10_overfitting/*.aux
+/output/week10_overfitting/*.fdb_latexmk
+/output/week10_overfitting/*.fls
+/output/week10_overfitting/*.log
+/output/week10_overfitting/*.nav
+/output/week10_overfitting/*.out
+/output/week10_overfitting/*.snm
+/output/week10_overfitting/*.toc
